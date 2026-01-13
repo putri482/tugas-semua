@@ -1,0 +1,262 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Unggeerrr: Roti Premium Terbaik</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* ====================================
+           1. WARNA DAN STYLE UMUM
+           ==================================== */
+        .bg-accent { background-color: #F8E8A6; } /* Kuning Muda/Krem */
+        .btn-accent { background-color: #B5651D; border-color: #B5651D; color: white; }
+        .btn-accent:hover { background-color: #9C5516; border-color: #9C5516; }
+
+        /* Styling Section Umum */
+        section {
+            padding: 80px 0;
+        }
+
+        /* ====================================
+           2. HERO SECTION
+           ==================================== */
+        .hero-section {
+            /* Ganti URL ini dengan gambar roti yang menarik milik Anda */
+            background: url('https://images.unsplash.com/photo-1542826433-286a11e43477') no-repeat center center/cover;
+            height: 100vh; 
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4); 
+        }
+
+        .hero-content {
+            z-index: 10; 
+        }
+
+        /* ====================================
+           3. PRODUCTS (CARDS)
+           ==================================== */
+        .card-img-top {
+            height: 250px; 
+            object-fit: cover;
+        }
+
+        /* ====================================
+           4. PROFILE SECTION (Integrasi CSS Profil)
+           ==================================== */
+        .profile-section {
+            background-color: #f8f9fa; /* Warna latar abu-abu muda */
+        }
+        
+        .profile-img {
+            /* Ukuran foto umum: 180x180 piksel */
+            width: 180px; 
+            height: 180px;
+            object-fit: cover;
+            margin: 0 auto; 
+            display: block;
+        }
+        
+        .profile-card-body {
+            padding-top: 0; 
+        }
+
+        @media (max-width: 767.98px) {
+            .profile-card-body {
+                padding-top: 1.5rem; 
+            }
+        }
+        
+        .text-accent-profile { 
+            color: #B5651D; 
+        }
+
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#main-navbar" data-bs-offset="56">
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm" id="main-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-success" href="#home">
+                <i class="fas fa-bread-slice me-2"></i> unggeerrr
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#profil">Profil</a></li> </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section text-white text-center">
+        <div class="container hero-content">
+            <h1 class="display-1 fw-bolder mb-3">Kehangatan Rasa, Kualitas Terbaik.</h1>
+            <p class="lead mb-5">Kami menyajikan kreasi roti dan kue segar yang dipanggang setiap hari dengan bahan-bahan premium pilihan.</p>
+            <a href="#about" class="btn btn-accent btn-lg shadow-lg">kepoin yuk kiw!!</a>
+        </div>
+    </header>
+
+    <section id="about" class="bg-accent">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold text-dark">Roti Kami</h2>
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <img src="metode-pembuatan-roti.png" class="img-fluid rounded shadow-lg" alt="Proses Pembuatan Roti">
+                </div>
+                <div class="col-md-6">
+                    <p class="lead fw-normal">Roti **unggeerrr** didirikan atas dasar kecintaan pada seni membuat roti klasik. Kami percaya bahwa roti terbaik dimulai dari proses yang lambat dan bahan-bahan alami.</p>
+                    <p>Setiap adonan kami diolah dengan fermentasi alami (sourdough) yang memberikan tekstur renyah di luar dan lembut di dalam, serta rasa yang kompleks. Kami menjauhi pengawet dan aditif, fokus hanya pada kesegaran dan kesehatan.</p>
+                    <p>Sejak didirikan pada tahun 2018, kami telah berkomitmen untuk membawa kebahagiaan melalui setiap gigitan, menjadikan pagi Anda lebih istimewa. Datang dan rasakan perbedaan dari tradisi pemanggangan otentik kami.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Pilihan Roti Signature Kami</h2>
+            
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                
+                <div class="col">
+                    <div class="card h-100 shadow-lg">
+                        <img src="roti soundron.webp" class="card-img-top" alt="Sourdough Original">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">1. Sourdough Original</h5>
+                            <p class="card-text">Roti gandum utuh dengan rasa asam alami yang khas dan kulit yang keras. Sempurna untuk bruschetta atau sandwich gourmet.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-lg">
+                        <img src="mentega.jpg" class="card-img-top" alt="Croissant Mentega">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">2. Croissant Mentega</h5>
+                            <p class="card-text">Ratusan lapisan mentega yang menghasilkan tekstur renyah dan ringan. Dipanggang segar setiap subuh.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-lg">
+                        <img src="roti hitam.jpg" class="card-img-top" alt="Rye Bread Seed">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">3. Roti Gandum Hitam Biji-bijian</h5>
+                            <p class="card-text">Pilihan sehat kaya serat dengan biji bunga matahari dan labu. Cocok untuk diet dan sarapan bergizi.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="profil" class="profile-section"> <div class="container text-center">
+            <h2 class="mb-5 fw-bold text-accent-profile">Profil Pembuat Website</h2>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="card p-4 shadow-lg border-0">
+                        <div class="row g-0 align-items-center">
+                            
+                            <div class="col-md-4">
+                                <img src="fotoku pakai seragam.jpg" 
+                                     class="img-fluid rounded-circle shadow-sm profile-img" 
+                                     alt="Foto Profil Putri Wijayanti">
+                            </div>
+                            
+                            <div class="col-md-8 text-md-start text-center">
+                                <div class="card-body profile-card-body">
+                                    <h3 class="card-title fw-bolder text-dark">Putri Wijayanti</h3>
+                                    <p class="lead text-muted">Pengembang Perangkat Lunak (PPLG) & Pembuat Website</p>
+                                    
+                                    <h5 class="mt-4 fw-bold text-accent-profile">Tentang Saya:</h5>
+                                    <p class="card-text">
+                                        Saya adalah **Putri Wijayanti**, seorang pelajar di bidang Pengembangan Perangkat Lunak dan Gim (PPLG). Saya memiliki minat pada *coding* yang sederhana dan praktis. Meskipun fokus utama saya di bidang teknologi, saya suka mencoba hal-hal baru dan mengaplikasikan ilmu *coding* untuk proyek kreatif seperti pembuatan website ini.
+                                    </p>
+                                    <p class="card-text">
+                                        Tujuan saya adalah menciptakan solusi digital yang efisien dan mudah digunakan. Saya percaya bahwa kesederhanaan adalah kunci dalam desain perangkat lunak.
+                                    </p>
+                                    
+                                    <h5 class="mt-4 fw-bold text-accent-profile">Motto:</h5>
+                                    <p class="card-text fst-italic"><small class="text-muted">"Semangat adalah hidup. Hidup adalah semangat."</small></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Pesan Sekarang atau Kunjungi Kami</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+                    <form class="p-4 rounded shadow-lg bg-white">
+                        <div class="mb-3">
+                            <label for="inputName" class="form-label">Nama Lengkap</label>
+                            <input type="text" class="form-control" id="inputName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="inputEmail" class="form-label">Alamat Email</label>
+                            <input type="email" class="form-control" id="inputEmail" required>
+                            <div id="emailHelp" class="form-text">Kami tidak akan pernah membagikan email Anda.</div>
+                        </div>
+                        <div class="mb-4">
+                            <label for="inputMessage" class="form-label">Pesan / Pesanan Khusus</label>
+                            <textarea class="form-control" id="inputMessage" rows="4" required></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-accent btn-lg">Kirim Pesan & Pesanan</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white pt-4 pb-4">
+        <div class="container text-center">
+            
+            <p class="mb-2">Ikuti Kami di Media Sosial:</p>
+            <div class="mb-3">
+                <a href="#" class="text-white mx-3 fs-4" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-white mx-3 fs-4" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-white mx-3 fs-4" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+
+            <hr class="text-light opacity-25">
+
+            <p class="mb-0">&copy; 2025 unggeerrr. Semua Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
